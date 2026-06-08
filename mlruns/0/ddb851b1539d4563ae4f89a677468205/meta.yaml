@@ -1,0 +1,14 @@
+artifact_uri: file:///E:/Project (Edge ML)/logai-main/anfcsystem/mlruns/0/ddb851b1539d4563ae4f89a677468205/artifacts
+end_time: 1773729050970
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: ddb851b1539d4563ae4f89a677468205
+run_name: skillful-wren-698
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773729043008
+status: 3
+tags: []
+user_id: Admin

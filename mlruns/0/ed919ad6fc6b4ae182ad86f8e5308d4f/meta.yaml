@@ -1,0 +1,14 @@
+artifact_uri: file:///E:/Project (Edge ML)/logai-main/anfcsystem/mlruns/0/ed919ad6fc6b4ae182ad86f8e5308d4f/artifacts
+end_time: 1775799692966
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: ed919ad6fc6b4ae182ad86f8e5308d4f
+run_name: rebellious-stoat-226
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1775799683968
+status: 3
+tags: []
+user_id: Admin

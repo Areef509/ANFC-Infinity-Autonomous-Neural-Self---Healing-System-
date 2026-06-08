@@ -1,0 +1,14 @@
+artifact_uri: file:///E:/Project (Edge ML)/logai-main/anfcsystem/mlruns/0/636bfa6cc35444b3a91782bf270ca4bd/artifacts
+end_time: 1775812116893
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 636bfa6cc35444b3a91782bf270ca4bd
+run_name: marvelous-fly-519
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1775812100353
+status: 3
+tags: []
+user_id: Admin

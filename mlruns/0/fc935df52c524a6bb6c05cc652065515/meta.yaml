@@ -1,0 +1,14 @@
+artifact_uri: file:///E:/Project (Edge ML)/logai-main/anfcsystem/mlruns/0/fc935df52c524a6bb6c05cc652065515/artifacts
+end_time: 1775836175906
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: fc935df52c524a6bb6c05cc652065515
+run_name: classy-fly-929
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1775836161644
+status: 3
+tags: []
+user_id: Admin

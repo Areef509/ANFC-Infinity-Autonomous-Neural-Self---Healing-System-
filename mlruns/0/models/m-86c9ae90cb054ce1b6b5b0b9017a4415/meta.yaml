@@ -1,0 +1,10 @@
+artifact_location: file:///E:/Project (Edge ML)/logai-main/anfcsystem/mlruns/0/models/m-86c9ae90cb054ce1b6b5b0b9017a4415/artifacts
+creation_timestamp: 1773729043050
+experiment_id: '0'
+last_updated_timestamp: 1773729050964
+model_id: m-86c9ae90cb054ce1b6b5b0b9017a4415
+model_type: null
+name: model
+source_run_id: ddb851b1539d4563ae4f89a677468205
+status: 2
+status_message: null

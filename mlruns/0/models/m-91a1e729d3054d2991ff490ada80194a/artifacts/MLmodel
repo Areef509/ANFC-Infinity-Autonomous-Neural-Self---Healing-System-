@@ -1,0 +1,23 @@
+artifact_path: file:///E:/Project (Edge ML)/logai-main/anfcsystem/mlruns/0/models/m-91a1e729d3054d2991ff490ada80194a/artifacts
+flavors:
+  python_function:
+    config:
+      device: null
+    data: data
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.pytorch
+    pickle_module_name: mlflow.pytorch.pickle_module
+    python_version: 3.10.11
+  pytorch:
+    code: null
+    model_data: data
+    pytorch_version: 2.9.1+cpu
+mlflow_version: 3.10.1
+model_id: m-91a1e729d3054d2991ff490ada80194a
+model_size_bytes: 76121
+model_uuid: m-91a1e729d3054d2991ff490ada80194a
+prompts: null
+run_id: ed919ad6fc6b4ae182ad86f8e5308d4f
+utc_time_created: '2026-04-10 05:41:24.035511'

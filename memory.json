@@ -1,0 +1,20 @@
+{
+    "normal": {
+        "no_action": {
+            "used": 149,
+            "success": 149
+        }
+    },
+    "memory_leak": {
+        "clear_temp_files": {
+            "used": 6,
+            "success": 6
+        }
+    },
+    "service_crash": {
+        "restart_spooler_service": {
+            "used": 21,
+            "success": 16
+        }
+    }
+}
