@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🚀 ANFC Infinity
 
 ## Autonomous AI Self-Healing Platform
@@ -126,3 +127,7 @@ Project: ANFC Infinity – Autonomous AI Self-Healing Platform
 ## ⚠ Disclaimer
 
 ANFC Infinity is currently a prototype and research-oriented platform demonstrating real-time monitoring, AI-assisted anomaly analysis, and self-healing workflow concepts. Future versions will expand predictive intelligence and enterprise-scale capabilities.
+=======
+# ANFC-Infinity-Autonomous-Neural-Self---Healing-System-
+A NeuralFix (ANFC) is an AI-powered self-healing system that detects, predicts, and automatically resolves software failures across cloud, healthcare, banking, and industrial environments. Using LSTM-CNN, LogAI, and reinforcement learning, it achieves 92.3% accuracy, 89% downtime reduction, and rapid failure recovery.
+>>>>>>> 97e43225e884be920c71a7e82b2568d47786b407
