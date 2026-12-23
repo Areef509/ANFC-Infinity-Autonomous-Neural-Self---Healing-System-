@@ -3,7 +3,7 @@
 
 ## Autonomous AI Self-Healing Platform
 
-ANFC Infinity is an AI-powered autonomous monitoring and self-healing platform designed to analyze system behavior, identify anomalies, predict operational risks, and enable intelligent recovery workflows in real time.
+ANFC Infinity is an AI-powered autonomous monitoring and self-healing platform designed to analyze system behavior, identify anomalies, predict operational risks, and enable intelligent recovery workflows in distributed and scalable perform in real time.
 
 The platform combines real-time monitoring, AI-assisted anomaly analysis, predictive intelligence concepts, and self-healing architecture into a unified observability system.
 
